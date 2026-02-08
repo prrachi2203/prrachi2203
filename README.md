@@ -12,8 +12,7 @@ Cloud security , AWS architecture , and practical infrastructure documentation.<
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=prrachi2203&theme=shadow_blue&no-frame=false&no-bg=false&margin-w=4)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=prrachi2203&limit=5&theme=dark&combine_all_yearly_contributions=true)
+
 
 ---
 [![](https://visitcount.itsvg.in/api?id=prrachi2203&icon=4&color=10)](https://visitcount.itsvg.in)
