@@ -17,4 +17,9 @@ Cloud security , AWS architecture , and practical infrastructure documentation.<
 ---
 [![](https://visitcount.itsvg.in/api?id=prrachi2203&icon=4&color=10)](https://visitcount.itsvg.in)
 
+<script src="https://platform.linkedin.com/badges/js/profile.js" async defer type="text/javascript"></script>
+
+<div class="badge-base LI-profile-badge" data-locale="en_US" data-size="large" data-theme="dark" data-type="VERTICAL" data-vanity="prachi-k-578843196" data-version="v1"><a class="badge-base__link LI-simple-link" href="https://in.linkedin.com/in/prachi-k-578843196?trk=profile-badge">Prachi K.</a></div>
+              
+
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
